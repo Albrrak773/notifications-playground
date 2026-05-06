@@ -472,7 +472,7 @@ export default function Page() {
             Notifications Playground
           </h1>
           <p className="text-gray-400 text-sm max-w-md mx-auto">
-            Test browser Notification API and Web Push in real-time. Experiment with permissions, local notifications, and push subscriptions.
+            AI slop to see how different web notification APIs work.
           </p>
         </header>
 
